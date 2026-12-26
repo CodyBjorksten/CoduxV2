@@ -86,34 +86,27 @@ h2{font:700 clamp(1.5rem,3vw,2rem)/1.2 var(--head);letter-spacing:-.02em;padding
 .job h3{font:600 1.1rem/1.4 var(--body)}
 .job p{color:var(--mist);max-width:62ch;margin-top:4px}
 
-.proj{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px 32px}
-.proj h3{font:600 1.25rem/1.35 var(--body)}
-.intro p{margin-top:8px;color:var(--mist);font-size:15px}
-.proj dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.proj dl div:first-child{padding-top:0}
-.proj dt{color:var(--mist);font-size:14px}
-
-.contact{text-align:center;margin-top:clamp(72px,10vw,128px);padding:clamp(56px,9vw,104px) 20px;border-radius:28px;background:var(--deep)}
-.contact h2{border:0;padding:0;font-size:clamp(1.8rem,5vw,3.6rem);max-width:16ch;margin:0 auto;text-wrap:balance}
-.contact p{margin:14px 0 26px;color:#dbe4ff}
+.contact{text-align:center;max-width:640px;margin:clamp(64px,8vw,96px) auto 0;padding:32px 20px;border-radius:20px;background:var(--deep)}
+.contact h2{border:0;padding:0;margin:0;font-size:clamp(1.3rem,3vw,1.75rem);text-wrap:balance}
+.contact p{margin:8px 0 18px;color:#dbe4ff;font-size:15px}
+.contact .btn{min-height:42px;padding:0 20px;font-size:14px}
 .contact :focus-visible{outline-color:#fff}
 footer{text-align:center;padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--mist)}
 footer a{color:var(--fg)}
 
 @media (max-width:760px){
-  .facts,.job,.proj{grid-template-columns:minmax(0,1fr)}
+  .facts,.job{grid-template-columns:minmax(0,1fr)}
   nav a{padding:8px 9px;font-size:13px}
   nav a.home{display:none}
   .mark{aspect-ratio:2;background-size:auto 190%}
 }
-@media (max-width:480px){.proj dl div{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:360px){nav a{padding:8px 6px;font-size:12px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <nav aria-label="Main"><a class="home" href="#top">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="cta" href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a class="home" href="#top">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a class="cta" href="#contact">Contact</a></nav>
 </header>
 
 <main id="top" class="wrap">
@@ -178,21 +171,6 @@ footer a{color:var(--fg)}
         <div><h3>Support Team</h3><p>Handled support tickets, troubleshooting and bug reports, and escalated documented technical issues to the developers.</p></div>
       </article>
     </div>
-  </section>
-
-  <section class="sec" id="projects">
-    <h2>Projects</h2>
-    <article class="proj">
-      <div class="intro">
-        <h3>Racing Live Support</h3>
-        <p>A support website for the Racing Live server. Members get help in one place, and staff manage every request from a private panel with Discord logging.</p>
-      </div>
-      <dl>
-        <div><dt>For members</dt><dd>Open a ticket, report rule-breaking users and report bugs</dd></div>
-        <div><dt>For staff</dt><dd>Handle every request from a private panel and follow activity through Discord logging</dd></div>
-        <div><dt>Built with</dt><dd>Cloudflare and Discord webhooks</dd></div>
-      </dl>
-    </article>
   </section>
 
   <section class="contact" id="contact">

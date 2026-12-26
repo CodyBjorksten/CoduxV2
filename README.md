@@ -4,7 +4,7 @@ A static one-page portfolio for Codux, a Discord community manager. HTML, CSS an
 
 - Live Discord status, avatar badge and "Listening to" card through [Lanyard](https://github.com/Phineas/lanyard) (WebSocket with REST fallback).
 - Soft click sound on navigation and buttons (`click.ogg`, with `click.mp3` as the Safari fallback).
-- Sections: About, Experience, Projects and Contact.
+- Sections: About, Experience and Contact.
 
 ## Files
 
