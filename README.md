@@ -15,6 +15,8 @@ index.html   kiwibot.webp   ordely.webp   sonarsy.webp   xenex.webp
 click.ogg    click.mp3       favicon.svg    vercel.json   .gitignore     LICENSE   README.md
 ```
 
+The Sypher Family page lives at `/sypher` (`sypher.html`, `sypher-banner.webp`, `sypher-crest.webp`).
+
 ## Deploy on Vercel
 
 1. Push the files to a GitHub repository (upload the files, not a zip or a folder).
